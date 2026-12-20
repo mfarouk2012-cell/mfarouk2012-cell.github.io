@@ -923,6 +923,11 @@ main[tabindex]:focus{outline:0}
 }
 
 
+.student-project{padding-block:2.3rem 2.7rem;border-top:1px solid var(--line)}
+.student-project h2{font-size:clamp(1.5rem,2.3vw,2.1rem);line-height:1.25}
+.student-project .lead{max-width:72ch;margin-top:.8rem}
+.student-links{display:flex;flex-wrap:wrap;gap:.65rem 2rem;margin-top:1.15rem}
+.student-links .more{margin:0}
 </style>
 <script>
 try { const t=localStorage.getItem("mf-color-mode"); if(t==="light"||t==="dark") document.documentElement.dataset.mode=t; } catch(e){}
@@ -1005,6 +1010,12 @@ if(!document.documentElement.dataset.mode) document.documentElement.dataset.mode
    <span class="sr" role="status" id="feedback"></span>
   </section>
  </div>
+  <section class="wrap student-project" aria-labelledby="student-title">
+   <p class="kicker">Featured analysis</p>
+   <h2 id="student-title">High School Student Performance</h2>
+   <p class="lead">How much does a class average change when a missed exam counts as zero? I explore 2,000 synthetic student records and test whether absence indicators improve predictions across classes.</p>
+   <div class="student-links"><a class="more" href="https://www.kaggle.com/code/mohamed1970/high-school-student-performance-eda-modeling">Read the notebook on Kaggle ↗</a><a class="more" href="https://www.kaggle.com/datasets/mohamed1970/high-school-students-performance-dataset">Explore the dataset ↗</a></div>
+  </section>
  </div>
 </main>
 <main id="about" class="inside" tabindex="-1" hidden>
