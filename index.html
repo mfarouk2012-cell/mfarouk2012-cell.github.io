@@ -1010,6 +1010,12 @@ if(!document.documentElement.dataset.mode) document.documentElement.dataset.mode
    <span class="sr" role="status" id="feedback"></span>
   </section>
  </div>
+  <section class="wrap student-project" id="forecasting" tabindex="-1" aria-labelledby="forecasting-title" style="scroll-margin-top:6rem">
+   <p class="kicker">Time series · Retail analytics</p>
+   <h2 id="forecasting-title">Sales Forecasting</h2>
+   <p class="lead">How much will the store sell next week? Across 12 weekly forecasts, a four-week average reduced mean absolute error by 16.8% compared with using last week’s sales. I traced the largest miss to changes in both order count and basket value.</p>
+   <div class="student-links"><a class="more" href="https://www.kaggle.com/code/mohamed1970/sales-forecasting-weekly-retail-sales">Read the notebook on Kaggle ↗</a><a class="more" href="https://github.com/mfarouk2012-cell/sales-forecasting">View the project on GitHub ↗</a><a class="more" href="https://doi.org/10.24432/C5BW33">Explore the data at UCI ↗</a></div>
+  </section>
   <section class="wrap student-project" id="churn" tabindex="-1" aria-labelledby="churn-title" style="scroll-margin-top:6rem">
    <p class="kicker">Supervised learning · Retail analytics</p>
    <h2 id="churn-title">Customer Churn Prediction</h2>
@@ -1276,13 +1282,13 @@ if(!document.documentElement.dataset.mode) document.documentElement.dataset.mode
  const routes={ '#library':['library','Code library'],
 
   '#home':['main','Author & Engineer'],'#books':['books','Books'],'#about':['about','About me'],
-  '#churn':['main','Customer Churn Prediction'],'#segmentation':['main','Customer Segmentation'],'#ecommerce':['main','E-Commerce Sales Analysis'],'#montreal':['main','Montreal Car Sharing'],'#charts':['about','One dataset, four charts'],'#code':['main','Try it in Python']
+  '#forecasting':['main','Sales Forecasting'],'#churn':['main','Customer Churn Prediction'],'#segmentation':['main','Customer Segmentation'],'#ecommerce':['main','E-Commerce Sales Analysis'],'#montreal':['main','Montreal Car Sharing'],'#charts':['about','One dataset, four charts'],'#code':['main','Try it in Python']
  }
  function render(move){
    const hash=Object.hasOwn(routes,location.hash)?location.hash:'#home'
-   const [page,title]=routes[hash],section=hash==='#churn'||hash==='#segmentation'||hash==='#ecommerce'||hash==='#montreal'||hash==='#charts'||hash==='#code'
+   const [page,title]=routes[hash],section=hash==='#forecasting'||hash==='#churn'||hash==='#segmentation'||hash==='#ecommerce'||hash==='#montreal'||hash==='#charts'||hash==='#code'
    for(const m of $$('main'))m.hidden=m.id!==page
-   const current=hash==='#churn'||hash==='#segmentation'||hash==='#ecommerce'||hash==='#montreal'?'#home':hash==='#code'?'#library':hash==='#charts'?'#about':hash
+   const current=hash==='#forecasting'||hash==='#churn'||hash==='#segmentation'||hash==='#ecommerce'||hash==='#montreal'?'#home':hash==='#code'?'#library':hash==='#charts'?'#about':hash
    for(const a of $$('#navigation a')){
     if(a.hash===current)a.setAttribute('aria-current','page')
     else a.removeAttribute('aria-current')
