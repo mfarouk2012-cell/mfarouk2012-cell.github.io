@@ -1010,6 +1010,12 @@ if(!document.documentElement.dataset.mode) document.documentElement.dataset.mode
    <span class="sr" role="status" id="feedback"></span>
   </section>
  </div>
+  <section class="wrap student-project" id="ecommerce" tabindex="-1" aria-labelledby="ecommerce-title" style="scroll-margin-top:6rem">
+   <p class="kicker">Business intelligence · Python</p>
+   <h2 id="ecommerce-title">E-Commerce Sales Analysis</h2>
+   <p class="lead">Should a retailer prepare for larger baskets or more orders? In November 2011, net merchandise value rose 34.8% even as average order value fell 4%. I used invoice data to separate the effects of order volume, basket value and credits.</p>
+   <div class="student-links"><a class="more" href="https://www.kaggle.com/code/mohamed1970/e-commerce-sales-what-drove-november-growth">Read the notebook on Kaggle ↗</a><a class="more" href="https://github.com/mfarouk2012-cell/e-commerce-sales-analysis">View the project on GitHub ↗</a><a class="more" href="https://doi.org/10.24432/C5BW33">Explore the data at UCI ↗</a></div>
+  </section>
   <section class="wrap student-project" id="montreal" tabindex="-1" aria-labelledby="montreal-title" style="scroll-margin-top:6rem">
    <p class="kicker">Spatial analysis · Python</p>
    <h2 id="montreal-title">Montreal Car Sharing</h2>
@@ -1258,13 +1264,13 @@ if(!document.documentElement.dataset.mode) document.documentElement.dataset.mode
  const routes={ '#library':['library','Code library'],
 
   '#home':['main','Author & Engineer'],'#books':['books','Books'],'#about':['about','About me'],
-  '#montreal':['main','Montreal Car Sharing'],'#charts':['about','One dataset, four charts'],'#code':['main','Try it in Python']
+  '#ecommerce':['main','E-Commerce Sales Analysis'],'#montreal':['main','Montreal Car Sharing'],'#charts':['about','One dataset, four charts'],'#code':['main','Try it in Python']
  }
  function render(move){
    const hash=Object.hasOwn(routes,location.hash)?location.hash:'#home'
-   const [page,title]=routes[hash],section=hash==='#montreal'||hash==='#charts'||hash==='#code'
+   const [page,title]=routes[hash],section=hash==='#ecommerce'||hash==='#montreal'||hash==='#charts'||hash==='#code'
    for(const m of $$('main'))m.hidden=m.id!==page
-   const current=hash==='#montreal'?'#home':hash==='#code'?'#library':hash==='#charts'?'#about':hash
+   const current=hash==='#ecommerce'||hash==='#montreal'?'#home':hash==='#code'?'#library':hash==='#charts'?'#about':hash
    for(const a of $$('#navigation a')){
     if(a.hash===current)a.setAttribute('aria-current','page')
     else a.removeAttribute('aria-current')
