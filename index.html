@@ -1010,6 +1010,12 @@ if(!document.documentElement.dataset.mode) document.documentElement.dataset.mode
    <span class="sr" role="status" id="feedback"></span>
   </section>
  </div>
+  <section class="wrap student-project" id="segmentation" tabindex="-1" aria-labelledby="segmentation-title" style="scroll-margin-top:6rem">
+   <p class="kicker">Customer analytics · RFM and K-means</p>
+   <h2 id="segmentation-title">Customer Segmentation</h2>
+   <p class="lead">Who buys again? Two groups had almost identical median times since their last purchase. Over the next 91 days, 92.4% of frequent buyers placed another order, compared with 58.2% of recent lighter buyers. I used purchase histories from 3,314 customers to explore the difference.</p>
+   <div class="student-links"><a class="more" href="https://www.kaggle.com/code/mohamed1970/customer-segmentation-who-buys-again">Read the notebook on Kaggle ↗</a><a class="more" href="https://github.com/mfarouk2012-cell/customer-segmentation">View the project on GitHub ↗</a><a class="more" href="https://doi.org/10.24432/C5BW33">Explore the data at UCI ↗</a></div>
+  </section>
   <section class="wrap student-project" id="ecommerce" tabindex="-1" aria-labelledby="ecommerce-title" style="scroll-margin-top:6rem">
    <p class="kicker">Business intelligence · Python</p>
    <h2 id="ecommerce-title">E-Commerce Sales Analysis</h2>
@@ -1264,13 +1270,13 @@ if(!document.documentElement.dataset.mode) document.documentElement.dataset.mode
  const routes={ '#library':['library','Code library'],
 
   '#home':['main','Author & Engineer'],'#books':['books','Books'],'#about':['about','About me'],
-  '#ecommerce':['main','E-Commerce Sales Analysis'],'#montreal':['main','Montreal Car Sharing'],'#charts':['about','One dataset, four charts'],'#code':['main','Try it in Python']
+  '#segmentation':['main','Customer Segmentation'],'#ecommerce':['main','E-Commerce Sales Analysis'],'#montreal':['main','Montreal Car Sharing'],'#charts':['about','One dataset, four charts'],'#code':['main','Try it in Python']
  }
  function render(move){
    const hash=Object.hasOwn(routes,location.hash)?location.hash:'#home'
-   const [page,title]=routes[hash],section=hash==='#ecommerce'||hash==='#montreal'||hash==='#charts'||hash==='#code'
+   const [page,title]=routes[hash],section=hash==='#segmentation'||hash==='#ecommerce'||hash==='#montreal'||hash==='#charts'||hash==='#code'
    for(const m of $$('main'))m.hidden=m.id!==page
-   const current=hash==='#ecommerce'||hash==='#montreal'?'#home':hash==='#code'?'#library':hash==='#charts'?'#about':hash
+   const current=hash==='#segmentation'||hash==='#ecommerce'||hash==='#montreal'?'#home':hash==='#code'?'#library':hash==='#charts'?'#about':hash
    for(const a of $$('#navigation a')){
     if(a.hash===current)a.setAttribute('aria-current','page')
     else a.removeAttribute('aria-current')
