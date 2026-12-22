@@ -1010,6 +1010,12 @@ if(!document.documentElement.dataset.mode) document.documentElement.dataset.mode
    <span class="sr" role="status" id="feedback"></span>
   </section>
  </div>
+  <section class="wrap student-project" id="montreal" tabindex="-1" aria-labelledby="montreal-title" style="scroll-margin-top:6rem">
+   <p class="kicker">Spatial analysis · Python</p>
+   <h2 id="montreal-title">Montreal Car Sharing</h2>
+   <p class="lead">If you could audit five of Montréal’s 249 car-sharing zones, where would you start? Comparing available car-hours with nearby zones changes three of the five choices. Two zones stay at the top across all four neighborhood sizes.</p>
+   <div class="student-links"><a class="more" href="https://www.kaggle.com/code/mohamed1970/montreal-car-sharing-which-five-zones-to-audit">Read the notebook on Kaggle ↗</a><a class="more" href="https://github.com/mfarouk2012-cell/montreal-car-sharing">View the project on GitHub ↗</a></div>
+  </section>
   <section class="wrap student-project" aria-labelledby="student-title">
    <p class="kicker">Featured analysis</p>
    <h2 id="student-title">High School Student Performance</h2>
@@ -1252,13 +1258,13 @@ if(!document.documentElement.dataset.mode) document.documentElement.dataset.mode
  const routes={ '#library':['library','Code library'],
 
   '#home':['main','Author & Engineer'],'#books':['books','Books'],'#about':['about','About me'],
-  '#charts':['about','One dataset, four charts'],'#code':['main','Try it in Python']
+  '#montreal':['main','Montreal Car Sharing'],'#charts':['about','One dataset, four charts'],'#code':['main','Try it in Python']
  }
  function render(move){
    const hash=Object.hasOwn(routes,location.hash)?location.hash:'#home'
-   const [page,title]=routes[hash],section=hash==='#charts'||hash==='#code'
+   const [page,title]=routes[hash],section=hash==='#montreal'||hash==='#charts'||hash==='#code'
    for(const m of $$('main'))m.hidden=m.id!==page
-   const current=hash==='#code'?'#library':hash==='#charts'?'#about':hash
+   const current=hash==='#montreal'?'#home':hash==='#code'?'#library':hash==='#charts'?'#about':hash
    for(const a of $$('#navigation a')){
     if(a.hash===current)a.setAttribute('aria-current','page')
     else a.removeAttribute('aria-current')
