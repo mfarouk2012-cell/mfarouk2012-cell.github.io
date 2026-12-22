@@ -1010,6 +1010,12 @@ if(!document.documentElement.dataset.mode) document.documentElement.dataset.mode
    <span class="sr" role="status" id="feedback"></span>
   </section>
  </div>
+  <section class="wrap student-project" id="xai" tabindex="-1" aria-labelledby="xai-title" style="scroll-margin-top:6rem">
+   <p class="kicker">Model interpretation · Exact SHAP</p>
+   <h2 id="xai-title">Explainable AI (XAI)</h2>
+   <p class="lead">Two customers last ordered 30 days ago. Why did the model give them a 71.4% and a 14.1% chance of inactivity? I traced most of the gap to order count and checked the explanations for 2,455 customers.</p>
+   <div class="student-links"><a class="more" href="https://www.kaggle.com/code/mohamed1970/explainable-ai-customer-risk-with-exact-shap">Read the notebook on Kaggle ↗</a><a class="more" href="https://github.com/mfarouk2012-cell/explainable-ai-xai">View the project on GitHub ↗</a><a class="more" href="#churn">Explore the original model ↓</a></div>
+  </section>
   <section class="wrap student-project" id="forecasting" tabindex="-1" aria-labelledby="forecasting-title" style="scroll-margin-top:6rem">
    <p class="kicker">Time series · Retail analytics</p>
    <h2 id="forecasting-title">Sales Forecasting</h2>
@@ -1282,13 +1288,13 @@ if(!document.documentElement.dataset.mode) document.documentElement.dataset.mode
  const routes={ '#library':['library','Code library'],
 
   '#home':['main','Author & Engineer'],'#books':['books','Books'],'#about':['about','About me'],
-  '#forecasting':['main','Sales Forecasting'],'#churn':['main','Customer Churn Prediction'],'#segmentation':['main','Customer Segmentation'],'#ecommerce':['main','E-Commerce Sales Analysis'],'#montreal':['main','Montreal Car Sharing'],'#charts':['about','One dataset, four charts'],'#code':['main','Try it in Python']
+  '#xai':['main','Explainable AI (XAI)'],'#forecasting':['main','Sales Forecasting'],'#churn':['main','Customer Churn Prediction'],'#segmentation':['main','Customer Segmentation'],'#ecommerce':['main','E-Commerce Sales Analysis'],'#montreal':['main','Montreal Car Sharing'],'#charts':['about','One dataset, four charts'],'#code':['main','Try it in Python']
  }
  function render(move){
    const hash=Object.hasOwn(routes,location.hash)?location.hash:'#home'
-   const [page,title]=routes[hash],section=hash==='#forecasting'||hash==='#churn'||hash==='#segmentation'||hash==='#ecommerce'||hash==='#montreal'||hash==='#charts'||hash==='#code'
+   const [page,title]=routes[hash],section=hash==='#xai'||hash==='#forecasting'||hash==='#churn'||hash==='#segmentation'||hash==='#ecommerce'||hash==='#montreal'||hash==='#charts'||hash==='#code'
    for(const m of $$('main'))m.hidden=m.id!==page
-   const current=hash==='#forecasting'||hash==='#churn'||hash==='#segmentation'||hash==='#ecommerce'||hash==='#montreal'?'#home':hash==='#code'?'#library':hash==='#charts'?'#about':hash
+   const current=hash==='#xai'||hash==='#forecasting'||hash==='#churn'||hash==='#segmentation'||hash==='#ecommerce'||hash==='#montreal'?'#home':hash==='#code'?'#library':hash==='#charts'?'#about':hash
    for(const a of $$('#navigation a')){
     if(a.hash===current)a.setAttribute('aria-current','page')
     else a.removeAttribute('aria-current')
