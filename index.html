@@ -938,7 +938,7 @@ if(!document.documentElement.dataset.mode) document.documentElement.dataset.mode
 .catalog h1{font-size:clamp(2.15rem,4.3vw,3.9rem)}
 .catalog-head p,.general-intro{margin-top:.8rem;color:var(--body)}
 .py-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,3vw,3rem)}
-@media(min-width:761px){.py-grid{grid-template-columns:repeat(6,minmax(0,1fr))}.py-book{grid-column:span 2}.py-book:nth-child(4){grid-column:2/span 2}}
+@media(min-width:761px){.py-grid{grid-template-columns:repeat(6,minmax(0,1fr))}.py-book{grid-column:span 2}.py-book:nth-child(7){grid-column:2/span 2}}
 .py-book{display:flex;flex-direction:column;align-items:stretch;min-width:0}
 .py-art{display:grid;place-items:center;width:100%;background:var(--wash);border-radius:14px;position:relative;padding:1.7rem 0 2rem;perspective:950px;isolation:isolate}
 .py-art:before{content:"";position:absolute;inset:0;background-image:radial-gradient(var(--tone) .85px,transparent 1px);background-size:12px 12px;opacity:.15;mask-image:linear-gradient(120deg,#000,transparent 60%);z-index:-1}
@@ -1008,7 +1008,7 @@ if(!document.documentElement.dataset.mode) document.documentElement.dataset.mode
    <h2 id="shelftitle"><svg viewBox="0 0 24 24" class="ic book" aria-hidden="true" width="24" height="24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6C9.6 4.3 6.2 3.7 2 4.3v15c3.7-.8 7.4-.1 10 1.6 2.6-1.7 6.3-2.4 10-1.6v-15C17.8 3.7 14.4 4.3 12 6Zm0 0v14.9"/></svg>Featured book</h2>
    <div class="book-layout">
     <button class="cover-control" type="button" data-open="details" aria-haspopup="dialog" aria-label="See the cover of Python Quick Reference Handbook">
-     <span class="book3d"><span class="spine"></span><span class="front"><img width="825" height="1275" src="assets/vol01.webp" alt="Python Quick Reference Handbook by Mohamed Farouk"></span></span>
+     <span class="book3d"><span class="spine"></span><span class="front"><img width="825" height="1275" src="assets/vol01.webp?v=20261226" alt="Python Quick Reference Handbook by Mohamed Farouk"></span></span>
     </button>
     <div class="description">
      <div class="status">Python Quick Reference Series · Vol. 01</div>
@@ -1129,55 +1129,57 @@ if(!document.documentElement.dataset.mode) document.documentElement.dataset.mode
  <div class="catalog-head"><div><h1 id="volume-title"><span>Python</span> Quick Reference Series</h1>
  <p>Explore 515 examples across eight handbooks. Search volumes 01–05 by page or topic, browse volumes 06–08 on GitHub, or download the code for any book.</p></div></div>
  <div class="py-grid"><article class="py-book" style="--tone:#113fc1;--wash:#e3ecf9">
- <button class="py-art" type="button" data-open="details" data-volume="1" aria-label="About Python Quick Reference Handbook" aria-haspopup="dialog"><img width="990" height="1530" src="assets/vol01.webp" alt="Python Quick Reference Handbook front cover"></button>
+ <button class="py-art" type="button" data-open="details" data-volume="1" aria-label="About Python Quick Reference Handbook" aria-haspopup="dialog"><img width="990" height="1530" src="assets/vol01.webp?v=20261226" alt="Python Quick Reference Handbook front cover"></button>
  <div class="py-meta"><b>VOL. 01</b> 13 chapters · 155 examples</div>
  <h2><button type="button" data-volume="1" data-open="details" aria-haspopup="dialog">Python Quick Reference Handbook</button></h2>
  <p>Look up syntax, work with collections and files, and trace common mistakes with short examples.</p>
  <div class="py-actions"><a class="btn solid" href="#library" aria-label="Browse code for Python Quick Reference Handbook">Browse code <span aria-hidden="true">→</span></a>
  <button type="button" class="btn outline" data-zip="1" aria-label="Download ZIP for Python Quick Reference Handbook"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download ZIP</button></div>
  </article><article class="py-book" style="--tone:#62319d;--wash:#eee6f8">
- <button class="py-art" type="button" data-open="details" data-volume="2" aria-label="About Advanced Python Quick Reference Handbook" aria-haspopup="dialog"><img width="990" height="1530" src="assets/vol02.webp" alt="Advanced Python Quick Reference Handbook front cover"></button>
+ <button class="py-art" type="button" data-open="details" data-volume="2" aria-label="About Advanced Python Quick Reference Handbook" aria-haspopup="dialog"><img width="990" height="1530" src="assets/vol02.webp?v=20261226" alt="Advanced Python Quick Reference Handbook front cover"></button>
  <div class="py-meta"><b>VOL. 02</b> 17 chapters · 72 examples</div>
  <h2><button type="button" data-volume="2" data-open="details" aria-haspopup="dialog">Advanced Python Quick Reference Handbook</button></h2>
  <p>Compare threads and processes, profile slow code, and test how a program handles failure.</p>
  <div class="py-actions"><a class="btn solid" href="#library-2" aria-label="Browse code for Advanced Python Quick Reference Handbook">Browse code <span aria-hidden="true">→</span></a>
  <button type="button" class="btn outline" data-zip="2" aria-label="Download ZIP for Advanced Python Quick Reference Handbook"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download ZIP</button></div>
  </article><article class="py-book" style="--tone:#087051;--wash:#e0f1e7">
- <button class="py-art" type="button" data-open="details" data-volume="3" aria-label="About Python for Data Analysis Quick Reference Handbook" aria-haspopup="dialog"><img width="990" height="1530" src="assets/vol03.webp" alt="Python for Data Analysis Quick Reference Handbook front cover"></button>
+ <button class="py-art" type="button" data-open="details" data-volume="3" aria-label="About Python for Data Analysis Quick Reference Handbook" aria-haspopup="dialog"><img width="990" height="1530" src="assets/vol03.webp?v=20261226" alt="Python for Data Analysis Quick Reference Handbook front cover"></button>
  <div class="py-meta"><b>VOL. 03</b> 16 chapters · 48 examples</div>
  <h2><button type="button" data-volume="3" data-open="details" aria-haspopup="dialog">Python for Data Analysis Quick Reference Handbook</button></h2>
  <p>Clean and join sales data, explain a change in totals, and build a monthly report with charts.</p>
  <div class="py-actions"><a class="btn solid" href="#library-3" aria-label="Browse code for Python for Data Analysis Quick Reference Handbook">Browse code <span aria-hidden="true">→</span></a>
  <button type="button" class="btn outline" data-zip="3" aria-label="Download ZIP for Python for Data Analysis Quick Reference Handbook"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download ZIP</button></div>
  </article><article class="py-book" style="--tone:#af4207;--wash:#fce9d8">
- <button class="py-art" type="button" data-open="details" data-volume="4" aria-label="About Python for Machine Learning Quick Reference Handbook" aria-haspopup="dialog"><img width="990" height="1530" src="assets/vol04.webp" alt="Python for Machine Learning Quick Reference Handbook front cover"></button>
+ <button class="py-art" type="button" data-open="details" data-volume="4" aria-label="About Python for Machine Learning Quick Reference Handbook" aria-haspopup="dialog"><img width="990" height="1530" src="assets/vol04.webp?v=20261226" alt="Python for Machine Learning Quick Reference Handbook front cover"></button>
  <div class="py-meta"><b>VOL. 04</b> 16 chapters · 48 examples</div>
  <h2><button type="button" data-volume="4" data-open="details" aria-haspopup="dialog">Python for Machine Learning Quick Reference Handbook</button></h2>
  <p>Find data leakage, compare models and decide which late deliveries to flag when only ten calls are possible.</p>
  <div class="py-actions"><a class="btn solid" href="#library-4" aria-label="Browse code for Python for Machine Learning Quick Reference Handbook">Browse code <span aria-hidden="true">→</span></a>
  <button type="button" class="btn outline" data-zip="4" aria-label="Download ZIP for Python for Machine Learning Quick Reference Handbook"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download ZIP</button></div>
  </article><article class="py-book" style="--tone:#96182b;--wash:#f7e5e9">
- <button class="py-art" type="button" data-open="details" data-volume="5" aria-label="About Python Automation Quick Reference Handbook" aria-haspopup="dialog"><img width="990" height="1530" src="assets/vol05.webp" alt="Python Automation Quick Reference Handbook front cover"></button>
+ <button class="py-art" type="button" data-open="details" data-volume="5" aria-label="About Python Automation Quick Reference Handbook" aria-haspopup="dialog"><img width="990" height="1530" src="assets/vol05.webp?v=20261226" alt="Python Automation Quick Reference Handbook front cover"></button>
  <div class="py-meta"><b>VOL. 05</b> 16 chapters · 48 examples</div>
  <h2><button type="button" data-volume="5" data-open="details" aria-haspopup="dialog">Python Automation Quick Reference Handbook</button></h2>
  <p>Preview file changes, build an Excel report and recover from an interrupted run without counting orders twice.</p>
  <div class="py-actions"><a class="btn solid" href="#library-5" aria-label="Browse code for Python Automation Quick Reference Handbook">Browse code <span aria-hidden="true">→</span></a>
  <button type="button" class="btn outline" data-zip="5" aria-label="Download ZIP for Python Automation Quick Reference Handbook"><svg viewBox="0 0 24 24" class="ic" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Download ZIP</button></div>
- </article></div>
-<div class="py-grid" style="margin-top:clamp(2rem,5vw,4rem)">
-<article class="py-book" style="--tone:#006560;--wash:#dff4ef;border-top:4px solid var(--tone)">
+ </article>
+<article class="py-book" style="--tone:#006560;--wash:#dff4ef">
+ <button class="py-art" type="button" data-open="details" data-volume="6" aria-label="About Python for Web Development Quick Reference Handbook" aria-haspopup="dialog"><img width="990" height="1530" src="assets/vol06.webp?v=20261226" alt="Python for Web Development Quick Reference Handbook front cover"></button>
  <div class="py-meta"><b>VOL. 06</b> 16 chapters · 48 examples</div>
- <h2>Python for Web Development Quick Reference Handbook</h2><p>Build a Flask booking app and test what happens when two people request the last seat.</p>
+ <h2><button type="button" data-volume="6" data-open="details" aria-haspopup="dialog">Python for Web Development Quick Reference Handbook</button></h2><p>Build a Flask booking app and test what happens when two people request the last seat.</p>
  <div class="py-actions"><a class="btn solid" href="https://github.com/mfarouk2012-cell/python-for-web-development-quick-reference-handbook" aria-label="Browse Python for Web Development Quick Reference Handbook on GitHub">GitHub ↗</a><a class="btn outline" href="https://github.com/mfarouk2012-cell/python-for-web-development-quick-reference-handbook/archive/refs/heads/main.zip" aria-label="Download ZIP for Python for Web Development Quick Reference Handbook">Download ZIP</a></div>
 </article>
-<article class="py-book" style="--tone:#433788;--wash:#eceafb;border-top:4px solid var(--tone)">
+<article class="py-book" style="--tone:#433788;--wash:#eceafb">
+ <button class="py-art" type="button" data-open="details" data-volume="7" aria-label="About Python for Data Engineering Quick Reference Handbook" aria-haspopup="dialog"><img width="990" height="1530" src="assets/vol07.webp?v=20261226" alt="Python for Data Engineering Quick Reference Handbook front cover"></button>
  <div class="py-meta"><b>VOL. 07</b> 16 chapters · 48 examples</div>
- <h2>Python for Data Engineering Quick Reference Handbook</h2><p>Find a missing meter reading in a full batch, repair the gap and rerun the pipeline with DuckDB.</p>
+ <h2><button type="button" data-volume="7" data-open="details" aria-haspopup="dialog">Python for Data Engineering Quick Reference Handbook</button></h2><p>Find a missing meter reading in a full batch, repair the gap and rerun the pipeline with DuckDB.</p>
  <div class="py-actions"><a class="btn solid" href="https://github.com/mfarouk2012-cell/python-for-data-engineering-quick-reference-handbook" aria-label="Browse Python for Data Engineering Quick Reference Handbook on GitHub">GitHub ↗</a><a class="btn outline" href="https://github.com/mfarouk2012-cell/python-for-data-engineering-quick-reference-handbook/archive/refs/heads/main.zip" aria-label="Download ZIP for Python for Data Engineering Quick Reference Handbook">Download ZIP</a></div>
 </article>
-<article class="py-book" style="--tone:#96164e;--wash:#fae6ef;border-top:4px solid var(--tone)">
+<article class="py-book" style="--tone:#96164e;--wash:#fae6ef">
+ <button class="py-art" type="button" data-open="details" data-volume="8" aria-label="About Python for Artificial Intelligence Quick Reference Handbook" aria-haspopup="dialog"><img width="990" height="1530" src="assets/vol08.webp?v=20261226" alt="Python for Artificial Intelligence Quick Reference Handbook front cover"></button>
  <div class="py-meta"><b>VOL. 08</b> 16 chapters · 48 examples</div>
- <h2>Python for Artificial Intelligence Quick Reference Handbook</h2><p>Compare search results, check a citation and decide when a camera loan assistant should withhold an answer.</p>
+ <h2><button type="button" data-volume="8" data-open="details" aria-haspopup="dialog">Python for Artificial Intelligence Quick Reference Handbook</button></h2><p>Compare search results, check a citation and decide when a camera loan assistant should withhold an answer.</p>
  <div class="py-actions"><a class="btn solid" href="https://github.com/mfarouk2012-cell/python-for-artificial-intelligence-quick-reference-handbook" aria-label="Browse Python for Artificial Intelligence Quick Reference Handbook on GitHub">GitHub ↗</a><a class="btn outline" href="https://github.com/mfarouk2012-cell/python-for-artificial-intelligence-quick-reference-handbook/archive/refs/heads/main.zip" aria-label="Download ZIP for Python for Artificial Intelligence Quick Reference Handbook">Download ZIP</a></div>
 </article>
 </div></section>
@@ -1202,7 +1204,7 @@ if(!document.documentElement.dataset.mode) document.documentElement.dataset.mode
 <main class="inside" id="library" hidden tabindex="-1">
  <div class="wrap py-switch" role="navigation" aria-label="Python volumes"><a href="#books">← All books</a><a href="#library">01 · Python</a><a href="#library-2">02 · Advanced</a><a href="#library-3">03 · Data analysis</a><a href="#library-4">04 · Machine learning</a><a href="#library-5">05 · Automation</a></div>
  <section class="wrap lib-top" aria-labelledby="lib-title">
-  <button type="button" data-open="details" aria-haspopup="dialog" class="lib-cover" aria-label="View the Python handbook"><span class="book3d"><span class="spine"></span><span class="front"><img width="825" height="1275" src="assets/vol01.webp" alt="Python Quick Reference Handbook by Mohamed Farouk"></span></span></button>
+  <button type="button" data-open="details" aria-haspopup="dialog" class="lib-cover" aria-label="View the Python handbook"><span class="book3d"><span class="spine"></span><span class="front"><img width="825" height="1275" src="assets/vol01.webp?v=20261226" alt="Python Quick Reference Handbook by Mohamed Farouk"></span></span></button>
   <div class="lib-name">
    <button type="button" data-open="details" aria-haspopup="dialog">Python Quick Reference Handbook <svg viewBox="0 0 24 24" class="ic il-right" aria-hidden="true" width="24" height="24" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button>
    <h1 id="lib-title">Code <span>library</span></h1>
@@ -1299,7 +1301,7 @@ if(!document.documentElement.dataset.mode) document.documentElement.dataset.mode
 <dialog id="details" aria-labelledby="details-title">
  <button type="button" class="dismiss" aria-label="Close book information" autofocus><svg viewBox="0 0 24 24" class="ic x" aria-hidden="true" width="24" height="24" stroke="currentColor" fill="none" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
  <div class="panel bookpanel">
-  <img src="assets/vol01.webp" alt="Front cover of Python Quick Reference Handbook" width="825" height="1275">
+  <img src="assets/vol01.webp?v=20261226" alt="Front cover of Python Quick Reference Handbook" width="825" height="1275">
   <div>
    <div class="status">Python Quick Reference Series · Vol. 01</div>
    <h2 id="details-title">Python Quick Reference Handbook</h2>
@@ -1351,7 +1353,7 @@ if(!document.documentElement.dataset.mode) document.documentElement.dataset.mode
  arrangeMenu()
  compact.addEventListener('change',arrangeMenu)
  let activeDialog
- window.pythonBooks=[{"title": "Python Quick Reference Handbook", "subtitle": "Illustrated Code Examples, Essential Concepts, Cheat Sheets, and Interview Questions", "description": "Look up syntax, work with collections and files, and trace common mistakes with short examples.", "image": "assets/vol01.webp", "repo": "https://github.com/mfarouk2012-cell/python-quick-reference-handbook", "tone": "#113fc1", "route": "#library", "count": 155, "chapters": 13}, {"title": "Advanced Python Quick Reference Handbook", "subtitle": "Illustrated Code Examples for Design Patterns, Concurrency, Performance Optimization, and Testing", "description": "Compare threads and processes, profile slow code, and test how a program handles failure.", "image": "assets/vol02.webp", "repo": "https://github.com/mfarouk2012-cell/advanced-python-quick-reference-handbook", "tone": "#62319d", "route": "#library-2", "count": 72, "chapters": 17}, {"title": "Python for Data Analysis Quick Reference Handbook", "subtitle": "Illustrated Examples for Cleaning, Combining, and Visualizing Data with pandas, NumPy, and Matplotlib", "description": "Clean and join sales data, explain a change in totals, and build a monthly report with charts.", "image": "assets/vol03.webp", "repo": "https://github.com/mfarouk2012-cell/python-for-data-analysis-quick-reference-handbook", "tone": "#087051", "route": "#library-3", "count": 48, "chapters": 16}, {"title": "Python for Machine Learning Quick Reference Handbook", "subtitle": "Illustrated Examples for Training, Testing, and Evaluating Models with scikit-learn", "description": "Find data leakage, compare models and decide which late deliveries to flag when only ten calls are possible.", "image": "assets/vol04.webp", "repo": "https://github.com/mfarouk2012-cell/python-for-machine-learning-quick-reference-handbook", "tone": "#af4207", "route": "#library-4", "count": 48, "chapters": 16}, {"title": "Python Automation Quick Reference Handbook", "subtitle": "Illustrated Scripts for Managing Files, Building Excel Reports, and Scheduling Tasks", "description": "Preview file changes, build an Excel report and recover from an interrupted run without counting orders twice.", "image": "assets/vol05.webp", "repo": "https://github.com/mfarouk2012-cell/python-automation-quick-reference-handbook", "tone": "#96182b", "route": "#library-5", "count": 48, "chapters": 16}]
+ window.pythonBooks=[{"title":"Python Quick Reference Handbook","subtitle":"Illustrated Code Examples, Essential Concepts, Cheat Sheets, and Interview Questions","description":"Look up syntax, work with collections and files, and trace common mistakes with short examples.","image":"assets/vol01.webp?v=20261226","repo":"https://github.com/mfarouk2012-cell/python-quick-reference-handbook","tone":"#113fc1","route":"#library","count":155,"chapters":13},{"title":"Advanced Python Quick Reference Handbook","subtitle":"Illustrated Code Examples for Design Patterns, Concurrency, Performance Optimization, and Testing","description":"Compare threads and processes, profile slow code, and test how a program handles failure.","image":"assets/vol02.webp?v=20261226","repo":"https://github.com/mfarouk2012-cell/advanced-python-quick-reference-handbook","tone":"#62319d","route":"#library-2","count":72,"chapters":17},{"title":"Python for Data Analysis Quick Reference Handbook","subtitle":"Illustrated Examples for Cleaning, Combining, and Visualizing Data with pandas, NumPy, and Matplotlib","description":"Clean and join sales data, explain a change in totals, and build a monthly report with charts.","image":"assets/vol03.webp?v=20261226","repo":"https://github.com/mfarouk2012-cell/python-for-data-analysis-quick-reference-handbook","tone":"#087051","route":"#library-3","count":48,"chapters":16},{"title":"Python for Machine Learning Quick Reference Handbook","subtitle":"Illustrated Examples for Training, Testing, and Evaluating Models with scikit-learn","description":"Find data leakage, compare models and decide which late deliveries to flag when only ten calls are possible.","image":"assets/vol04.webp?v=20261226","repo":"https://github.com/mfarouk2012-cell/python-for-machine-learning-quick-reference-handbook","tone":"#af4207","route":"#library-4","count":48,"chapters":16},{"title":"Python Automation Quick Reference Handbook","subtitle":"Illustrated Scripts for Managing Files, Building Excel Reports, and Scheduling Tasks","description":"Preview file changes, build an Excel report and recover from an interrupted run without counting orders twice.","image":"assets/vol05.webp?v=20261226","repo":"https://github.com/mfarouk2012-cell/python-automation-quick-reference-handbook","tone":"#96182b","route":"#library-5","count":48,"chapters":16},{"title":"Python for Web Development Quick Reference Handbook","repo":"https://github.com/mfarouk2012-cell/python-for-web-development-quick-reference-handbook","image":"assets/vol06.webp?v=20261226","description":"Build a Flask booking app and test what happens when two people request the last seat.","tone":"#00636b","subtitle":"Illustrated Flask Examples for Building Web Forms, Working with SQLite, and Testing APIs","route":"https://github.com/mfarouk2012-cell/python-for-web-development-quick-reference-handbook/archive/refs/heads/main.zip","count":48,"chapters":16},{"title":"Python for Data Engineering Quick Reference Handbook","repo":"https://github.com/mfarouk2012-cell/python-for-data-engineering-quick-reference-handbook","image":"assets/vol07.webp?v=20261226","description":"Find a missing meter reading in a full batch, repair the gap and rerun the pipeline with DuckDB.","tone":"#393a96","subtitle":"Illustrated Examples for Building and Testing Data Pipelines with DuckDB and Parquet","route":"https://github.com/mfarouk2012-cell/python-for-data-engineering-quick-reference-handbook/archive/refs/heads/main.zip","count":48,"chapters":16},{"title":"Python for Artificial Intelligence Quick Reference Handbook","repo":"https://github.com/mfarouk2012-cell/python-for-artificial-intelligence-quick-reference-handbook","image":"assets/vol08.webp?v=20261226","description":"Compare search results, check a citation and decide when a camera loan assistant should withhold an answer.","tone":"#a32260","subtitle":"Illustrated Examples of Semantic Search, Embeddings, RAG, and Answer Verification","route":"https://github.com/mfarouk2012-cell/python-for-artificial-intelligence-quick-reference-handbook/archive/refs/heads/main.zip","count":48,"chapters":16}]
  const routes={ '#library-5':['library','Python Automation code'], '#library-4':['library','Python for Machine Learning code'], '#library-2':['library','Advanced Python code'], '#library-3':['library','Python for Data Analysis code'], '#library':['library','Code library'],
 
   '#home':['main','Author & Engineer'],'#books':['books','Books'],'#about':['about','About me'],
@@ -1411,7 +1413,7 @@ if(!document.documentElement.dataset.mode) document.documentElement.dataset.mode
        dlg.querySelector('.subtitle + p').textContent=book.description
        dlg.querySelector('.series').textContent=book.chapters+' chapters · '+book.count+' examples'
        const link=dlg.querySelector('.lib-from-book')
-       link.href=book.route;link.textContent='Browse all '+book.count+' examples →'
+       link.href=book.route;link.textContent=n>5?'Download all 48 examples (ZIP)':'Browse all '+book.count+' examples →'
        const go=dlg.querySelector('#try')
        go.href=book.repo;go.textContent='View on GitHub';go.target='_blank';go.rel='noopener noreferrer'
      }
